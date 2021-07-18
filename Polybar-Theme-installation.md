@@ -13,4 +13,4 @@ LAUNCH POLYBAR WITH THE THEME AT STARTUP
 for that you will have to add this line to your .config/awesome/rc.lua :
 awful.spawn.with_shell("./.config//polybar/polybar/launch.sh")
 
-Translated with www.DeepL.com/Translator (free version)
+
