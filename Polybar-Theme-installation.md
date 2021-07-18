@@ -19,7 +19,8 @@ before installing the theme you must install these programs:
 after that, you have to put the "polybar" folder in your .config/polybar folder.
 then you have to launch.sh with ./.config/polybar/polybar/launch.sh
 
-LAUNCH POLYBAR WITH THE THEME AT STARTUP
+**LAUNCH POLYBAR WITH THE THEME AT STARTUP**
+
 for that you will have to add this line to your .config/awesome/rc.lua :
 awful.spawn.with_shell("./.config//polybar/polybar/launch.sh")
 
